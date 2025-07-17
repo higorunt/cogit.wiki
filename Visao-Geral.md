@@ -172,15 +172,6 @@ pub async fn ask_question(&self, question: &str) -> Result<String, CogitError> {
 }
 ```
 
-## 📊 Performance Comparada
-
-| Métrica | Git + IA Naive | COGIT |
-|---------|----------------|-------|
-| Tokens por commit | ~1000 | ~50 |
-| Tempo de commit | ~10s | ~2s |
-| Custo OpenAI | $0.10 | $0.01 |
-| Precisão IA | 70% | 95% |
-
 ## Tecnologias Utilizadas
 
 ```toml
