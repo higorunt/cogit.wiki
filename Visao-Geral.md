@@ -1,6 +1,6 @@
 # Visão Geral Técnica
 
-## 🏗️ Arquitetura do Sistema
+## Arquitetura do Sistema
 
 O COGIT está organizado em 4 módulos principais:
 
@@ -64,7 +64,7 @@ Interface de linha de comando usando clap:
 - Chamadas para módulos específicos
 - Tratamento de erros
 
-## 📁 Estrutura do Repositório
+## Estrutura do Repositório
 
 ```
 .cogit/
@@ -79,7 +79,7 @@ Interface de linha de comando usando clap:
 
 **Diferença do Git:** Usamos JSON ao invés de formato binário, facilitando debug e desenvolvimento.
 
-## ⚡ Otimização Principal
+##  Otimização Principal
 
 ### Problema Original
 ```
@@ -105,7 +105,7 @@ let diff = calculate_diff(&old_content, &new_content)?; // 3 linhas
 let embedding = openai_api.embedding(&diff.patch)?;
 ```
 
-## 🔄 Workflow de Commit com IA
+## Workflow de Commit com IA
 
 1. **Detecção**: `cogit add` identifica arquivos modificados
 2. **Diff**: Sistema calcula mudanças linha por linha
@@ -127,7 +127,7 @@ pub async fn commit_with_ai(&mut self, message: &str) -> Result<String, CogitErr
 }
 ```
 
-## 🧠 Sistema de Busca Semântica
+## Sistema de Busca Semântica
 
 ### Geração de Embeddings
 ```rust
@@ -181,7 +181,7 @@ pub async fn ask_question(&self, question: &str) -> Result<String, CogitError> {
 | Custo OpenAI | $0.10 | $0.01 |
 | Precisão IA | 70% | 95% |
 
-## 🔧 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 ```toml
 [dependencies]
