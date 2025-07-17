@@ -223,9 +223,3 @@ A escolha do Rust se mostrou acertada:
 - ✅ **Concorrência simples** para chamadas de API
 - ✅ **Refactoring seguro** quando mudamos arquitetura
 - ✅ **Deploy simples** (binário estático)
-
-**Tempo de desenvolvimento:**
-- Primeira semana: frustrante (learning curve)
-- Segunda semana: produtivo
-- Terceira semana: muito produtivo
-- Resultado: código mais robusto que em outras linguagens 
