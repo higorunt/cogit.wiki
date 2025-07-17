@@ -1,91 +1,52 @@
-# COGIT - Cognition Git 🚀
+# COGIT - Cognition Git
 
-Bem-vindo à Wiki oficial do **COGIT**, o primeiro sistema de controle de versão inteligente que combina as funcionalidades tradicionais do Git com análise semântica avançada por Inteligência Artificial.
+Bem-vindo à Wiki do **COGIT**, um sistema de controle de versão que combina Git com Inteligência Artificial.
 
-## 📖 Sumário da Wiki
+## O que é o COGIT?
 
-### 🏠 **Início**
-- **[Home](Home)** - Esta página principal
-- **[Visão Geral](Visao-Geral)** - Introdução ao projeto e conceitos fundamentais
+O COGIT é basicamente um Git que entende o que você está fazendo no código. Desenvolvido em Rust, ele não só versiona arquivos mas também analisa semanticamente as mudanças usando embeddings da OpenAI.
 
-### 🚀 **Começando**
-- **[Instalação](Instalacao)** - Como instalar e configurar o COGIT
-- **[Guia Rápido](Guia-Rapido)** - Primeiros passos e comandos básicos
-- **[Exemplos Práticos](Exemplos-Praticos)** - Casos de uso reais
+## Páginas da Wiki
 
-### 🏗️ **Arquitetura**
-- **[Arquitetura do Sistema](Arquitetura-Sistema)** - Estrutura técnica e componentes
-- **[Comparação com Git](Comparacao-Git)** - Diferenças e melhorias em relação ao Git
-- **[Sistema de IA](Sistema-IA)** - Como funciona a integração com embeddings
+### Começando
+- **[Visão Geral](Visao-Geral)** - Entenda o projeto
+- **[Instalação](Instalacao)** - Como instalar
+- **[Guia Rápido](Guia-Rapido)** - Primeiros passos
 
-### 📚 **Referência**
-- **[Comandos CLI](Comandos-CLI)** - Referência completa dos comandos
-- **[API Interna](API-Interna)** - Documentação dos módulos Rust
-- **[Configuração](Configuracao)** - Opções de configuração
+### Referência
+- **[Comandos CLI](Comandos-CLI)** - Lista dos comandos
+- **[Arquitetura](Arquitetura-Sistema)** - Como funciona por dentro
+- **[Sistema de IA](Sistema-IA)** - Integração com embeddings
 
-### 🎓 **Contexto Acadêmico**
-- **[Projeto Acadêmico](Projeto-Academico)** - Contexto educacional e objetivos didáticos
-- **[Aspectos de Rust](Aspectos-Rust)** - Como Rust foi aplicado no projeto
+### Contexto do Projeto
+- **[Projeto Acadêmico](Projeto-Academico)** - Contexto da UnB
+- **[Aspectos de Rust](Aspectos-Rust)** - Por que Rust foi usado
 
-### 🤝 **Contribuição**
-- **[Guia de Desenvolvimento](Guia-Desenvolvimento)** - Para contribuidores
-- **[Roadmap](Roadmap)** - Próximas funcionalidades
-
----
-
-## 🎯 O que é o COGIT?
-
-O **COGIT** é um sistema revolucionário que vai além do controle de versão tradicional:
-
-- 🧠 **Inteligência Artificial**: Compreende semanticamente as mudanças no código
-- 🔍 **Busca Inteligente**: Consultas em linguagem natural sobre o histórico
-- ⚡ **Performance Otimizada**: Processa apenas mudanças (diffs), não arquivos inteiros
-- 🦀 **Rust Nativo**: Segurança de memória e performance garantidas
-- 🔗 **Compatible**: Workflow familiar aos usuários Git
-
-## 🚀 Exemplo Rápido
+## Exemplo Rápido
 
 ```bash
 # Inicializar repositório
 cogit init
 
-# Adicionar arquivos
+# Adicionar arquivos 
 cogit add .
 
-# Fazer commit com análise IA automática
-cogit commit -m "Implementar autenticação de usuários"
+# Fazer commit (com análise IA automática)
+cogit commit -m "Implementar autenticação"
 
-# Buscar semanticamente no histórico
+# Perguntar para a IA sobre o código
 cogit ask -q "Como funciona a autenticação?"
 ```
 
-## 🎓 Contexto Acadêmico
+## Principal Diferença do Git
 
-Este projeto foi desenvolvido como trabalho da disciplina **Linguagens de Programação** na **Universidade de Brasília**, demonstrando:
+A grande sacada do COGIT é que ele processa apenas as **mudanças** (diffs) ao invés de arquivos inteiros. Isso economiza 90% dos tokens da OpenAI e torna os commits muito mais rápidos.
 
-- **Paradigmas de Programação**: Imperativo, funcional e orientado a objetos via traits
-- **Sistemas de Tipos**: Tipagem estática forte com safety guarantees
-- **Gerenciamento de Memória**: Ownership e borrowing sem garbage collector
-- **Programação Assíncrona**: Integração com APIs através de async/await
-- **Modularização**: Organização clara de responsabilidades
-
-## 👥 Equipe
+## Equipe
 
 - **Higor Roger de Freitas Santos** - 221006440
 - **Evelyn Caroline Morais Targino** - 221006404
 
 **Professor:** Marcelo Ladeira  
 **Disciplina:** Linguagens de Programação  
-**Universidade:** UnB - Universidade de Brasília
-
----
-
-## 🔗 Links Úteis
-
-- **[Repositório GitHub](https://github.com/usuario/cogit)** - Código fonte
-- **[Documentação Técnica](docs/)** - Guias detalhados no repositório
-- **[Apresentação do Seminário](APRESENTACAO_SEMINARIO.md)** - Contexto acadêmico completo
-
----
-
-**Explore a Wiki para entender completamente como o COGIT revoluciona o controle de versão através da Inteligência Artificial!** 
+**UnB - 2025.1** 
